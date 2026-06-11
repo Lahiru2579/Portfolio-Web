@@ -1,0 +1,1043 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Lahiru Lakshan — Cybersecurity Undergraduate portfolio. Specializing in network security, ethical hacking, vulnerability assessment, and SOC operations. Available for internships in Sri Lanka and remote." />
+  <meta name="keywords" content="cybersecurity, portfolio, ethical hacking, network security, SOC analyst, internship, Kali Linux, Wireshark, Nmap, Sri Lanka" />
+  <meta name="author" content="Lahiru Lakshan" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="Lahiru Lakshan | Cybersecurity Portfolio" />
+  <meta property="og:description" content="Cybersecurity Undergraduate | Ethical Hacking | Network Security | Available for Internship" />
+  <meta property="og:type" content="website" />
+
+  <title>Lahiru Lakshan | Cybersecurity Portfolio</title>
+
+  <!-- Google Fonts: Orbitron (display), JetBrains Mono (terminal), Inter (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=JetBrains+Mono:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="src/css/animations.css" />
+  <link rel="stylesheet" href="src/css/main.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       MINIMAL LOADER OVERLAY
+  ============================================================ -->
+  <div id="boot-overlay" class="boot-overlay" aria-hidden="true">
+    <div class="loader-wrap">
+      <div class="loader-logo">
+        <span class="loader-bracket">&lt;</span>LAHIRU LAKSHAN<span class="loader-bracket">/&gt;</span>
+      </div>
+      <p class="loader-name">Welcome..</p>
+      <p class="loader-role">Cybersecurity Portfolio</p>
+      <div class="loader-bar-wrap">
+        <div class="loader-bar" id="boot-progress-bar"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       CUSTOM CURSOR
+  ============================================================ -->
+  <div class="cursor-dot" id="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursor-ring" aria-hidden="true"></div>
+
+  <!-- ============================================================
+       NAVIGATION
+  ============================================================ -->
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-brand" aria-label="Home">
+        <span class="brand-tag"> /</span>
+        <span class="brand-name">LAHIRU LAKSHAN</span>
+        <span class="brand-tag"> /</span>
+        <span class="brand-status" aria-label="Status: Online">● ONLINE</span>
+      </a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu" id="nav-menu" role="menubar">
+        <li role="none"><a href="#about"          class="nav-link" role="menuitem">./about</a></li>
+        <li role="none"><a href="#education"      class="nav-link" role="menuitem">./education</a></li>
+        <li role="none"><a href="#skills"         class="nav-link" role="menuitem">./skills</a></li>
+        <li role="none"><a href="#projects"       class="nav-link" role="menuitem">./projects</a></li>
+        <li role="none"><a href="#labs"           class="nav-link" role="menuitem">./labs</a></li>
+        <li role="none"><a href="#contact"        class="nav-link nav-link--cta" role="menuitem">contact --me</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ============================================================
+       MAIN CONTENT
+  ============================================================ -->
+  <main id="main-content">
+
+    <!-- ── 1. HERO ─────────────────────────────────────────────── -->
+    <section id="hero" class="hero" aria-label="Hero section">
+      <canvas id="matrix-canvas" aria-hidden="true"></canvas>
+
+      <div class="hero__inner">
+        <!-- Left column -->
+        <div class="hero__copy">
+          <div class="hero__badge">
+            <span class="badge-pulse" aria-hidden="true"></span>
+            <span>⚡ AVAILABLE FOR INTERNSHIP</span>
+          </div>
+
+          <p class="hero__greeting">// Hello, World!</p>
+
+          <h1 class="hero__name">
+            <span class="name--first glitch" data-text="LAHIRU">LAHIRU</span>
+            <span class="name--last">LAKSHAN</span>
+          </h1>
+
+          <div class="hero__title" aria-live="polite">
+            <span class="prompt-char" aria-hidden="true">&gt; </span>
+            <span id="typing-text" class="typing-text"></span>
+            <span class="typing-cursor" aria-hidden="true">|</span>
+          </div>
+
+          <p class="hero__tagline">Securing digital environments,<br>one vulnerability at a time.</p>
+
+          <div class="hero__cta">
+            <a href="Lahiru_Lakshan_Resume.pdf" download class="btn btn--primary" aria-label="Download CV">
+              <svg aria-hidden="true" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+              Download CV
+            </a>
+            <a href="#contact" class="btn btn--secondary" aria-label="Contact me">
+              <svg aria-hidden="true" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              Contact Me
+            </a>
+            <a href="#projects" class="btn btn--ghost">View Projects →</a>
+          </div>
+
+          <!-- Quick stats strip -->
+          <div class="hero__stats" role="list" aria-label="Quick statistics">
+            <div class="stat" role="listitem">
+              <span class="stat__val" data-count="2">2</span><span class="stat__suffix">+</span>
+              <span class="stat__label">Projects</span>
+            </div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="stat" role="listitem">
+              <span class="stat__val" data-count="3">3</span>
+              <span class="stat__label">Certifications</span>
+            </div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="stat" role="listitem">
+              <span class="stat__val" data-count="2">2</span><span class="stat__suffix">+</span>
+              <span class="stat__label">Yrs. Study</span>
+            </div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="stat" role="listitem">
+              <span class="stat__val" data-count="500">500</span><span class="stat__suffix">+</span>
+              <span class="stat__label">Lab Hours</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right column: photo + mini terminal -->
+        <div class="hero__visual">
+          <div class="profile-frame" aria-label="Profile photo">
+            <div class="profile-ring profile-ring--1" aria-hidden="true"></div>
+            <div class="profile-ring profile-ring--2" aria-hidden="true"></div>
+            <div class="profile-ring profile-ring--3" aria-hidden="true"></div>
+            <figure class="profile-photo">
+              <img
+                src="src/assets/images/profile-000.jpg"
+                alt="Lahiru Lakshan — Cybersecurity Undergraduate"
+                class="profile-img"
+                loading="eager"
+                onerror="this.parentElement.classList.add('profile-photo--fallback'); this.style.display='none';"
+              />
+              <span class="profile-initials" aria-hidden="true">LL</span>
+            </figure>
+            <div class="profile-badge" aria-hidden="true">
+              <span>🔒</span> CYBER SECURITY
+            </div>
+          </div>
+
+          <!-- Terminal card -->
+          <div class="terminal-card hero-terminal" role="complementary" aria-label="System info terminal">
+            <div class="terminal-header">
+              <div class="t-dots" aria-hidden="true">
+                <span class="t-dot t-dot--red"></span>
+                <span class="t-dot t-dot--yellow"></span>
+                <span class="t-dot t-dot--green"></span>
+              </div>
+              <span class="t-title">system_info.sh</span>
+            </div>
+            <div class="terminal-body">
+              <p><span class="t-prompt">$</span> whoami</p>
+              <p class="t-out">lahiru_lakshan</p>
+              <p><span class="t-prompt">$</span> cat status.txt</p>
+              <p class="t-out t-green">STATUS :: INTERNSHIP_READY</p>
+              <p><span class="t-prompt">$</span> ls ./tools</p>
+              <p class="t-out t-cyan">kali nmap wireshark burpsuite metasploit</p>
+              <p><span class="t-prompt">$</span> ping soc-team.local</p>
+              <p class="t-out t-green">Reply from career: bytes=32 time=1ms TTL=64</p>
+              <p><span class="t-prompt">$</span> <span class="blink-cursor">_</span></p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll indicator -->
+      <div class="scroll-indicator" aria-hidden="true">
+        <span class="scroll-label">SCROLL</span>
+        <div class="scroll-line"><div class="scroll-dot"></div></div>
+      </div>
+    </section>
+
+    <!-- ── 2. ABOUT ─────────────────────────────────────────────── -->
+    <section id="about" class="section" aria-label="About me">
+      <div class="container">
+        <header class="section__header reveal">
+          <p class="section__eyebrow">// 01 — WHO AM I</p>
+          <h2 class="section__title">About <span class="accent-green">Me</span></h2>
+        </header>
+
+        <div class="about__grid">
+          <!-- Bio -->
+          <div class="about__bio reveal reveal--left">
+            <div class="terminal-card">
+              <div class="terminal-header">
+                <div class="t-dots" aria-hidden="true">
+                  <span class="t-dot t-dot--red"></span>
+                  <span class="t-dot t-dot--yellow"></span>
+                  <span class="t-dot t-dot--green"></span>
+                </div>
+                <span class="t-title">about.md</span>
+              </div>
+              <div class="terminal-body terminal-body--prose">
+                <p><span class="t-comment">## Summary</span></p>
+                <p>I'm a <strong class="accent-green">Cybersecurity undergraduate</strong> at Victoria University, Melbourne, with a deep passion for threat detection, vulnerability analysis, and securing digital infrastructure.</p>
+                <p>My hands-on experience spans <strong class="accent-cyan">IDS development</strong>, <strong class="accent-cyan">vulnerability scanning</strong>, and <strong class="accent-cyan">network traffic analysis</strong> — using industry-standard tools such as Kali Linux, Wireshark, Nmap, Burp Suite, and Metasploit.</p>
+                <p>I'm actively seeking an <strong class="accent-green">internship in SOC operations</strong>, penetration testing, or security engineering where I can contribute real value while sharpening my craft alongside experienced professionals.</p>
+                <p><span class="t-comment">## Goals</span></p>
+                <p>→ Transition into a <strong>SOC Analyst</strong> or <strong>Penetration Tester</strong> role<br/>
+                   → Earn advanced certs (CEH, CompTIA Security+, OSCP)<br/>
+                   → Contribute to open-source security tooling<br/>
+                   → Help organisations reduce their attack surface</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Quick-info panel -->
+          <div class="about__info reveal reveal--right">
+            <div class="info-card glass-card">
+              <h3 class="info-card__title">Quick Info</h3>
+              <ul class="info-list">
+                <li class="info-item">
+                  <span class="info-icon" aria-hidden="true">👤</span>
+                  <span class="info-label">Name</span>
+                  <span class="info-val">Lahiru Lakshan</span>
+                </li>
+                <li class="info-item">
+                  <span class="info-icon" aria-hidden="true">📍</span>
+                  <span class="info-label">Location</span>
+                  <span class="info-val">Horana, Sri Lanka</span>
+                </li>
+                <li class="info-item">
+                  <span class="info-icon" aria-hidden="true">🎓</span>
+                  <span class="info-label">Degree</span>
+                  <span class="info-val">BIT — Cyber Security</span>
+                </li>
+                <li class="info-item">
+                  <span class="info-icon" aria-hidden="true">🏛️</span>
+                  <span class="info-label">University</span>
+                  <span class="info-val">Victoria University, AU</span>
+                </li>
+                <li class="info-item">
+                  <span class="info-icon" aria-hidden="true">💼</span>
+                  <span class="info-label">Open To</span>
+                  <span class="info-val accent-green">Internship / Freelance</span>
+                </li>
+                <li class="info-item">
+                  <span class="info-icon" aria-hidden="true">🌐</span>
+                  <span class="info-label">Languages</span>
+                  <span class="info-val">Sinhala, English</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Soft skills -->
+            <div class="soft-skills glass-card">
+              <h3 class="info-card__title">Soft Skills</h3>
+              <div class="tag-cloud">
+                <span class="tag">Team Collaboration</span>
+                <span class="tag">Fast Learner</span>
+                <span class="tag">Problem Solving</span>
+                <span class="tag">Attention to Detail</span>
+                <span class="tag">Critical Thinking</span>
+                <span class="tag">Communication</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── 3. EDUCATION ─────────────────────────────────────────── -->
+    <section id="education" class="section section--alt" aria-label="Education history">
+      <div class="container">
+        <header class="section__header reveal">
+          <p class="section__eyebrow">// 02 — ACADEMIC BACKGROUND</p>
+          <h2 class="section__title">Edu<span class="accent-green">cation</span></h2>
+        </header>
+
+        <div class="timeline" role="list">
+
+          <!-- Entry 1 — Victoria University -->
+          <div class="timeline__item reveal" role="listitem">
+            <div class="timeline__marker" aria-hidden="true">
+              <span class="marker-icon">🎓</span>
+            </div>
+            <div class="timeline__card glass-card">
+              <div class="tc-header">
+                <div>
+                  <h3 class="tc-title">Bachelor of Information Technology</h3>
+                  <p class="tc-subtitle accent-cyan">Major in Cyber Security</p>
+                </div>
+                <span class="tc-badge tc-badge--active">CURRENT</span>
+              </div>
+              <p class="tc-org">🏛️ Victoria University, Melbourne, Australia</p>
+              <p class="tc-date">📅 Oct 2023 – Present</p>
+              <ul class="tc-list">
+                <li>Coursework: Network Security, Cryptography, Digital Forensics, Ethical Hacking</li>
+                <li>Applied hands-on learning through IDS and alert management projects</li>
+                <li>Studying SIEM fundamentals, cloud security, and API security</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Entry 2 — NSBM -->
+          <div class="timeline__item reveal" role="listitem">
+            <div class="timeline__marker" aria-hidden="true">
+              <span class="marker-icon">📚</span>
+            </div>
+            <div class="timeline__card glass-card">
+              <div class="tc-header">
+                <div>
+                  <h3 class="tc-title">Foundation Programme — Information Technology</h3>
+                </div>
+                <span class="tc-badge tc-badge--done">COMPLETED</span>
+              </div>
+              <p class="tc-org">🏛️ NSBM Green University, Homagama, Sri Lanka</p>
+              <p class="tc-date">📅 Oct 2022 – Oct 2023</p>
+              <ul class="tc-list">
+                <li>Fundamentals of programming, databases, and IT systems</li>
+                <li>Introduction to computer networks and web technologies</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Entry 3 — O/L -->
+          <div class="timeline__item reveal" role="listitem">
+            <div class="timeline__marker" aria-hidden="true">
+              <span class="marker-icon">🏫</span>
+            </div>
+            <div class="timeline__card glass-card">
+              <div class="tc-header">
+                <div>
+                  <h3 class="tc-title">General Certificate of Education — Ordinary Level</h3>
+                </div>
+                <span class="tc-badge tc-badge--done">COMPLETED</span>
+              </div>
+              <p class="tc-org">🏛️ Royal College, Horana, Sri Lanka</p>
+              <ul class="tc-list">
+                <li>Focused on science and mathematics streams</li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ── 4. SKILLS ────────────────────────────────────────────── -->
+    <section id="skills" class="section" aria-label="Skills">
+      <div class="container">
+        <header class="section__header reveal">
+          <p class="section__eyebrow">// 03 — TECHNICAL ARSENAL</p>
+          <h2 class="section__title">Skill<span class="accent-green">set</span></h2>
+        </header>
+
+        <!-- Tabs -->
+        <div class="skills-tabs reveal" role="tablist" aria-label="Skill categories">
+          <button class="skills-tab active" data-tab="cybersec" role="tab" aria-selected="true"  aria-controls="tab-cybersec" id="btn-cybersec">🛡️ Cyber Sec</button>
+          <button class="skills-tab"        data-tab="network"  role="tab" aria-selected="false" aria-controls="tab-network"  id="btn-network">🌐 Networking</button>
+          <button class="skills-tab"        data-tab="progr"    role="tab" aria-selected="false" aria-controls="tab-progr"    id="btn-progr">💻 Programming</button>
+          <button class="skills-tab"        data-tab="tools"    role="tab" aria-selected="false" aria-controls="tab-tools"    id="btn-tools">🔧 Tools</button>
+        </div>
+
+        <!-- Cybersecurity panel -->
+        <div class="skills-panel active" id="tab-cybersec" role="tabpanel" aria-labelledby="btn-cybersec">
+          <div class="skills-grid">
+            <div class="skill-item reveal"><span class="skill-name">Vulnerability Assessment</span><div class="skill-bar-wrap"><div class="skill-bar" data-pct="75"><span class="skill-pct">75%</span></div></div></div>
+            <div class="skill-item reveal"><span class="skill-name">Network Security</span><div class="skill-bar-wrap"><div class="skill-bar" data-pct="72"><span class="skill-pct">72%</span></div></div></div>
+            <div class="skill-item reveal"><span class="skill-name">SIEM Fundamentals</span><div class="skill-bar-wrap"><div class="skill-bar" data-pct="65"><span class="skill-pct">65%</span></div></div></div>
+            <div class="skill-item reveal"><span class="skill-name">Ethical Hacking</span><div class="skill-bar-wrap"><div class="skill-bar" data-pct="68"><span class="skill-pct">68%</span></div></div></div>
+            <div class="skill-item reveal"><span class="skill-name">Digital Forensics</span><div class="skill-bar-wrap"><div class="skill-bar" data-pct="58"><span class="skill-pct">58%</span></div></div></div>
+            <div class="skill-item reveal"><span class="skill-name">Incident Response Basics</span><div class="skill-bar-wrap"><div class="skill-bar" data-pct="60"><span class="skill-pct">60%</span></div></div></div>
+            <div class="skill-item reveal"><span class="skill-name">API Security</span><div class="skill-bar-wrap"><div class="skill-bar" data-pct="62"><span class="skill-pct">62%</span></div></div></div>
+            <div class="skill-item reveal"><span class="skill-name">Cloud Security</span><div class="skill-bar-wrap"><div class="skill-bar" data-pct="55"><span class="skill-pct">55%</span></div></div></div>
+          </div>
+        </div>
+
+        <!-- Networking panel -->
+        <div class="skills-panel" id="tab-network" role="tabpanel" aria-labelledby="btn-network">
+          <div class="skills-grid">
+            <div class="skill-item reveal"><span class="skill-name">TCP/IP Fundamentals</span><div class="skill-bar-wrap"><div class="skill-bar" data-pct="78"><span class="skill-pct">78%</span></div></div></div>
+            <div class="skill-item reveal"><span class="skill-name">Network Troubleshooting</span><div class="skill-bar-wrap"><div class="skill-bar" data-pct="72"><span class="skill-pct">72%</span></div></div></div>
+            <div class="skill-item reveal"><span class="skill-name">DNS / HTTP / HTTPS</span><div class="skill-bar-wrap"><div class="skill-bar" data-pct="68"><span class="skill-pct">68%</span></div></div></div>
+            <div class="skill-item reveal"><span class="skill-name">Firewall Concepts</span><div class="skill-bar-wrap"><div class="skill-bar" data-pct="64"><span class="skill-pct">64%</span></div></div></div>
+            <div class="skill-item reveal"><span class="skill-name">VPN Technologies</span><div class="skill-bar-wrap"><div class="skill-bar" data-pct="60"><span class="skill-pct">60%</span></div></div></div>
+            <div class="skill-item reveal"><span class="skill-name">Packet Analysis</span><div class="skill-bar-wrap"><div class="skill-bar" data-pct="74"><span class="skill-pct">74%</span></div></div></div>
+          </div>
+        </div>
+
+        <!-- Programming panel -->
+        <div class="skills-panel" id="tab-progr" role="tabpanel" aria-labelledby="btn-progr">
+          <div class="skills-grid">
+            <div class="skill-item reveal"><span class="skill-name">Python</span><div class="skill-bar-wrap"><div class="skill-bar" data-pct="65"><span class="skill-pct">65%</span></div></div></div>
+            <div class="skill-item reveal"><span class="skill-name">HTML5</span><div class="skill-bar-wrap"><div class="skill-bar" data-pct="78"><span class="skill-pct">78%</span></div></div></div>
+            <div class="skill-item reveal"><span class="skill-name">CSS3</span><div class="skill-bar-wrap"><div class="skill-bar" data-pct="72"><span class="skill-pct">72%</span></div></div></div>
+            <div class="skill-item reveal"><span class="skill-name">JavaScript</span><div class="skill-bar-wrap"><div class="skill-bar" data-pct="60"><span class="skill-pct">60%</span></div></div></div>
+            <div class="skill-item reveal"><span class="skill-name">Java</span><div class="skill-bar-wrap"><div class="skill-bar" data-pct="50"><span class="skill-pct">50%</span></div></div></div>
+            <div class="skill-item reveal"><span class="skill-name">Bash Scripting</span><div class="skill-bar-wrap"><div class="skill-bar" data-pct="62"><span class="skill-pct">62%</span></div></div></div>
+          </div>
+        </div>
+
+        <!-- Tools panel -->
+        <div class="skills-panel" id="tab-tools" role="tabpanel" aria-labelledby="btn-tools">
+          <div class="tools-grid">
+            <div class="tool-card glass-card reveal" data-tool="Kali Linux">
+              <div class="tool-icon" aria-hidden="true">🐉</div>
+              <p class="tool-name">Kali Linux</p>
+              <span class="tool-badge">Advanced</span>
+            </div>
+            <div class="tool-card glass-card reveal" data-tool="Nmap">
+              <div class="tool-icon" aria-hidden="true">🔍</div>
+              <p class="tool-name">Nmap</p>
+              <span class="tool-badge">Advanced</span>
+            </div>
+            <div class="tool-card glass-card reveal" data-tool="Wireshark">
+              <div class="tool-icon" aria-hidden="true">🦈</div>
+              <p class="tool-name">Wireshark</p>
+              <span class="tool-badge">Proficient</span>
+            </div>
+            <div class="tool-card glass-card reveal" data-tool="Burp Suite">
+              <div class="tool-icon" aria-hidden="true">🕷️</div>
+              <p class="tool-name">Burp Suite</p>
+              <span class="tool-badge">Proficient</span>
+            </div>
+            <div class="tool-card glass-card reveal" data-tool="Metasploit">
+              <div class="tool-icon" aria-hidden="true">💀</div>
+              <p class="tool-name">Metasploit</p>
+              <span class="tool-badge">Intermediate</span>
+            </div>
+            <div class="tool-card glass-card reveal" data-tool="Git">
+              <div class="tool-icon" aria-hidden="true">🌿</div>
+              <p class="tool-name">Git</p>
+              <span class="tool-badge">Proficient</span>
+            </div>
+            <div class="tool-card glass-card reveal" data-tool="Linux CLI">
+              <div class="tool-icon" aria-hidden="true">🐧</div>
+              <p class="tool-name">Linux CLI</p>
+              <span class="tool-badge">Proficient</span>
+            </div>
+            <div class="tool-card glass-card reveal" data-tool="Cisco PT">
+              <div class="tool-icon" aria-hidden="true">🔗</div>
+              <p class="tool-name">Cisco Packet Tracer</p>
+              <span class="tool-badge">Proficient</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ── 5. CERTIFICATIONS ────────────────────────────────────── -->
+    <section id="certifications" class="section section--alt" aria-label="Certifications">
+      <div class="container">
+        <header class="section__header reveal">
+          <p class="section__eyebrow">// 04 — CREDENTIALS</p>
+          <h2 class="section__title">Certifi<span class="accent-green">cations</span></h2>
+        </header>
+
+        <div class="cert-grid">
+
+          <article class="cert-card glass-card reveal" aria-label="Cisco Introduction to Cybersecurity certification">
+            <div class="cert-card__icon" aria-hidden="true">🛡️</div>
+            <div class="cert-card__body">
+              <h3 class="cert-card__title">Introduction to Cybersecurity</h3>
+              <p class="cert-card__issuer accent-cyan">Cisco Networking Academy</p>
+              <p class="cert-card__desc">Covers foundational cybersecurity concepts, cyber threats, and security practices for digital environments.</p>
+              <div class="cert-card__footer">
+                <span class="cert-badge cert-badge--active">✓ VERIFIED</span>
+                <a href="https://www.netacad.com/" target="_blank" rel="noopener" class="cert-link" aria-label="View Cisco cert">View Credential ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="cert-card glass-card reveal" aria-label="Cisco Packet Tracer certification">
+            <div class="cert-card__icon" aria-hidden="true">🌐</div>
+            <div class="cert-card__body">
+              <h3 class="cert-card__title">Cisco Packet Tracer</h3>
+              <p class="cert-card__issuer accent-cyan">Cisco Networking Academy</p>
+              <p class="cert-card__desc">Hands-on simulation of network configuration, routing, switching, and troubleshooting using Cisco Packet Tracer.</p>
+              <div class="cert-card__footer">
+                <span class="cert-badge cert-badge--active">✓ VERIFIED</span>
+                <a href="https://www.netacad.com/" target="_blank" rel="noopener" class="cert-link" aria-label="View Cisco cert">View Credential ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="cert-card glass-card reveal" aria-label="Cisco Network Defense certification">
+            <div class="cert-card__icon" aria-hidden="true">🔒</div>
+            <div class="cert-card__body">
+              <h3 class="cert-card__title">Network Defense</h3>
+              <p class="cert-card__issuer accent-cyan">Cisco Networking Academy</p>
+              <p class="cert-card__desc">Advanced network defense strategies including firewall configuration, access control, intrusion detection, and hardening.</p>
+              <div class="cert-card__footer">
+                <span class="cert-badge cert-badge--active">✓ VERIFIED</span>
+                <a href="https://www.netacad.com/" target="_blank" rel="noopener" class="cert-link" aria-label="View Cisco cert">View Credential ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Placeholder — next cert -->
+          <article class="cert-card cert-card--upcoming glass-card reveal" aria-label="Upcoming certification">
+            <div class="cert-card__icon" aria-hidden="true">🎯</div>
+            <div class="cert-card__body">
+              <h3 class="cert-card__title">CompTIA Security+</h3>
+              <p class="cert-card__issuer accent-cyan">CompTIA</p>
+              <p class="cert-card__desc">Currently preparing for Security+ — the globally recognized baseline cybersecurity certification.</p>
+              <div class="cert-card__footer">
+                <span class="cert-badge cert-badge--upcoming">⏳ IN PROGRESS</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ── 6. EXPERIENCE ────────────────────────────────────────── -->
+    <section id="experience" class="section" aria-label="Experience">
+      <div class="container">
+        <header class="section__header reveal">
+          <p class="section__eyebrow">// 05 — WORK HISTORY</p>
+          <h2 class="section__title">Experi<span class="accent-green">ence</span></h2>
+        </header>
+
+        <div class="timeline" role="list">
+
+          <div class="timeline__item reveal" role="listitem">
+            <div class="timeline__marker" aria-hidden="true">
+              <span class="marker-icon">💼</span>
+            </div>
+            <div class="timeline__card glass-card">
+              <div class="tc-header">
+                <div>
+                  <h3 class="tc-title">Cybersecurity Internship</h3>
+                  <p class="tc-subtitle accent-cyan">SOC / Security Analyst Role</p>
+                </div>
+                <span class="tc-badge tc-badge--seeking">🔍 SEEKING</span>
+              </div>
+              <p class="tc-org">📍 Open to opportunities in Sri Lanka &amp; Remote</p>
+              <p class="tc-date">📅 Available Immediately</p>
+              <ul class="tc-list">
+                <li>Interested in SOC analyst, network security, or pen-testing intern roles</li>
+                <li>Ready to assist with threat monitoring, log analysis, and vulnerability scanning</li>
+                <li>Comfortable with Kali Linux, Wireshark, Nmap, and SIEM tooling</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline__item reveal" role="listitem">
+            <div class="timeline__marker" aria-hidden="true">
+              <span class="marker-icon">🔬</span>
+            </div>
+            <div class="timeline__card glass-card">
+              <div class="tc-header">
+                <div>
+                  <h3 class="tc-title">Independent Security Research</h3>
+                  <p class="tc-subtitle accent-cyan">Self-Directed Learning</p>
+                </div>
+                <span class="tc-badge tc-badge--active">ONGOING</span>
+              </div>
+              <p class="tc-org">🔓 Personal Lab Environment</p>
+              <p class="tc-date">📅 2022 – Present</p>
+              <ul class="tc-list">
+                <li>Built and tested an Intrusion Detection System using Python log monitoring</li>
+                <li>Researched alert fatigue patterns in web application security pipelines</li>
+                <li>Practised CTF challenges on TryHackMe and PortSwigger Web Security Academy</li>
+                <li>Studied Cisco-accredited courses on network defence and packet tracer simulation</li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ── 7. PROJECTS ──────────────────────────────────────────── -->
+    <section id="projects" class="section section--alt" aria-label="Projects">
+      <div class="container">
+        <header class="section__header reveal">
+          <p class="section__eyebrow">// 06 — BUILT &amp; DEPLOYED</p>
+          <h2 class="section__title">Pro<span class="accent-green">jects</span></h2>
+        </header>
+
+        <div class="projects-grid">
+
+          <article class="project-card glass-card reveal" aria-label="Real-Time IDS project">
+            <div class="project-card__top">
+              <span class="project-status project-status--done">✓ Completed</span>
+              <div class="project-card__links">
+                <a href="#" class="icon-link" aria-label="View on GitHub" title="GitHub">
+                  <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                </a>
+              </div>
+            </div>
+            <h3 class="project-card__title">Real-Time Intrusion Detection System</h3>
+            <p class="project-card__desc">Developed a real-time IDS using Python log-monitoring techniques to detect and surface suspicious network/system activity. Focused on threat detection workflows and tuning alert thresholds to reduce false positives.</p>
+            <ul class="project-features">
+              <li>Log file monitoring with real-time alerting engine</li>
+              <li>Suspicious pattern detection via regex rule sets</li>
+              <li>Event correlation and security reporting dashboard</li>
+            </ul>
+            <div class="project-card__tags">
+              <span class="tag">Python</span><span class="tag">Linux</span><span class="tag">Log Analysis</span><span class="tag">IDS</span>
+            </div>
+          </article>
+
+          <article class="project-card glass-card reveal" aria-label="Alert Fatigue Reduction System project">
+            <div class="project-card__top">
+              <span class="project-status project-status--ongoing">⟳ Ongoing</span>
+              <div class="project-card__links">
+                <a href="#" class="icon-link" aria-label="View on GitHub" title="GitHub">
+                  <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                </a>
+              </div>
+            </div>
+            <h3 class="project-card__title">Web App Alert Fatigue Reduction System</h3>
+            <p class="project-card__desc">Designing a system to intelligently reduce false-positive security alerts in web applications. Applies log analysis, event correlation, and smart filtering to dramatically improve the signal-to-noise ratio in security monitoring pipelines.</p>
+            <ul class="project-features">
+              <li>False-positive suppression via ML-assisted rule weighting</li>
+              <li>Log analysis pipeline with configurable alert thresholds</li>
+              <li>Real-time monitoring dashboard for security events</li>
+            </ul>
+            <div class="project-card__tags">
+              <span class="tag">Python</span><span class="tag">Web Security</span><span class="tag">Log Analysis</span><span class="tag">Alert Mgmt</span>
+            </div>
+          </article>
+
+          <article class="project-card glass-card reveal" aria-label="Password Strength Checker">
+            <div class="project-card__top">
+              <span class="project-status project-status--done">✓ Completed</span>
+              <div class="project-card__links">
+                <a href="#" class="icon-link" aria-label="View on GitHub" title="GitHub">
+                  <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                </a>
+              </div>
+            </div>
+            <h3 class="project-card__title">Password Strength Analyser</h3>
+            <p class="project-card__desc">Interactive web-based tool that analyses password strength in real-time using entropy calculations and NIST guidelines. Educates users on secure password creation practices.</p>
+            <ul class="project-features">
+              <li>Entropy-based strength scoring algorithm</li>
+              <li>Pattern detection (common words, sequences, breached passwords)</li>
+              <li>Visual strength indicator with actionable recommendations</li>
+            </ul>
+            <div class="project-card__tags">
+              <span class="tag">JavaScript</span><span class="tag">HTML/CSS</span><span class="tag">Security Awareness</span>
+            </div>
+          </article>
+
+          <article class="project-card glass-card reveal" aria-label="Network Port Scanner">
+            <div class="project-card__top">
+              <span class="project-status project-status--done">✓ Completed</span>
+              <div class="project-card__links">
+                <a href="#" class="icon-link" aria-label="View on GitHub" title="GitHub">
+                  <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                </a>
+              </div>
+            </div>
+            <h3 class="project-card__title">Python Network Port Scanner</h3>
+            <p class="project-card__desc">Lightweight Python-based port scanner with service banner grabbing, designed for reconnaissance during authorised security assessments.</p>
+            <ul class="project-features">
+              <li>Multi-threaded TCP/UDP port scanning</li>
+              <li>Service fingerprinting &amp; banner grabbing</li>
+              <li>JSON/HTML report generation</li>
+            </ul>
+            <div class="project-card__tags">
+              <span class="tag">Python</span><span class="tag">Nmap</span><span class="tag">Networking</span><span class="tag">Recon</span>
+            </div>
+          </article>
+
+          <article class="project-card glass-card reveal" aria-label="Security Awareness Website">
+            <div class="project-card__top">
+              <span class="project-status project-status--done">✓ Completed</span>
+            </div>
+            <h3 class="project-card__title">Security Awareness Portal</h3>
+            <p class="project-card__desc">Educational web portal built to raise cybersecurity awareness — covering phishing, social engineering, password hygiene, and safe browsing in a visually engaging format.</p>
+            <ul class="project-features">
+              <li>Interactive phishing simulation and quiz module</li>
+              <li>Responsive design for all devices</li>
+              <li>Content aligned with NIST security awareness guidelines</li>
+            </ul>
+            <div class="project-card__tags">
+              <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Education</span>
+            </div>
+          </article>
+
+          <article class="project-card glass-card reveal" aria-label="Packet Analyser">
+            <div class="project-card__top">
+              <span class="project-status project-status--ongoing">⟳ In Dev</span>
+            </div>
+            <h3 class="project-card__title">Packet Capture Analyser</h3>
+            <p class="project-card__desc">Python-based packet capture analyser that processes .pcap files to identify anomalous traffic patterns, potential exfiltration, and suspicious connection behaviour.</p>
+            <ul class="project-features">
+              <li>PCAP parsing with Scapy library</li>
+              <li>Protocol dissection: HTTP, DNS, TCP, UDP, ICMP</li>
+              <li>Anomaly flagging based on baseline traffic profiles</li>
+            </ul>
+            <div class="project-card__tags">
+              <span class="tag">Python</span><span class="tag">Scapy</span><span class="tag">Wireshark</span><span class="tag">Forensics</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ── 8. LABS ───────────────────────────────────────────────── -->
+    <section id="labs" class="section" aria-label="Cybersecurity labs and practice platforms">
+      <div class="container">
+        <header class="section__header reveal">
+          <p class="section__eyebrow">// 07 — PRACTICE ARENAS</p>
+          <h2 class="section__title">Labs &amp; <span class="accent-green">Practice</span></h2>
+        </header>
+
+        <div class="labs-grid">
+
+          <div class="lab-card glass-card reveal" aria-label="TryHackMe profile">
+            <div class="lab-card__header">
+              <span class="lab-icon" aria-hidden="true">🟥</span>
+              <div>
+                <h3 class="lab-name">TryHackMe</h3>
+                <p class="lab-handle accent-cyan">tryhackme.com/p/lahirulakshan</p>
+              </div>
+            </div>
+            <div class="lab-stats">
+              <div class="lab-stat"><span class="lab-stat__val accent-green">15+</span><span class="lab-stat__lbl">Rooms</span></div>
+              <div class="lab-stat"><span class="lab-stat__val accent-cyan">Hacker</span><span class="lab-stat__lbl">Rank</span></div>
+            </div>
+            <div class="lab-progress-wrap">
+              <div class="lab-progress-bar" data-pct="62" style="width:62%"></div>
+            </div>
+            <p class="lab-focus">Focus: Pre-Security Path, Jr. Penetration Tester, SOC Level 1</p>
+            <a href="https://tryhackme.com" target="_blank" rel="noopener" class="lab-link" aria-label="Visit TryHackMe profile">Visit Profile ↗</a>
+          </div>
+
+          <div class="lab-card glass-card reveal" aria-label="Hack The Box profile">
+            <div class="lab-card__header">
+              <span class="lab-icon" aria-hidden="true">🟩</span>
+              <div>
+                <h3 class="lab-name">Hack The Box</h3>
+                <p class="lab-handle accent-cyan">hackthebox.com</p>
+              </div>
+            </div>
+            <div class="lab-stats">
+              <div class="lab-stat"><span class="lab-stat__val accent-green">5+</span><span class="lab-stat__lbl">Machines</span></div>
+              <div class="lab-stat"><span class="lab-stat__val accent-cyan">Noob</span><span class="lab-stat__lbl">Rank</span></div>
+            </div>
+            <div class="lab-progress-wrap">
+              <div class="lab-progress-bar" data-pct="30" style="width:30%"></div>
+            </div>
+            <p class="lab-focus">Focus: Starting Point path, Linux fundamentals, Web challenges</p>
+            <a href="https://hackthebox.com" target="_blank" rel="noopener" class="lab-link" aria-label="Visit HTB profile">Visit Profile ↗</a>
+          </div>
+
+          <div class="lab-card glass-card reveal" aria-label="PortSwigger Web Security Academy">
+            <div class="lab-card__header">
+              <span class="lab-icon" aria-hidden="true">🕸️</span>
+              <div>
+                <h3 class="lab-name">PortSwigger</h3>
+                <p class="lab-handle accent-cyan">portswigger.net/web-security</p>
+              </div>
+            </div>
+            <div class="lab-stats">
+              <div class="lab-stat"><span class="lab-stat__val accent-green">10+</span><span class="lab-stat__lbl">Labs</span></div>
+              <div class="lab-stat"><span class="lab-stat__val accent-cyan">Apprentice</span><span class="lab-stat__lbl">Level</span></div>
+            </div>
+            <div class="lab-progress-wrap">
+              <div class="lab-progress-bar" data-pct="40" style="width:40%"></div>
+            </div>
+            <p class="lab-focus">Focus: SQL Injection, XSS, CSRF, Authentication vulnerabilities</p>
+            <a href="https://portswigger.net/web-security" target="_blank" rel="noopener" class="lab-link" aria-label="Visit PortSwigger Web Security Academy">Visit Platform ↗</a>
+          </div>
+
+          <div class="lab-card glass-card reveal" aria-label="picoCTF profile">
+            <div class="lab-card__header">
+              <span class="lab-icon" aria-hidden="true">🏴</span>
+              <div>
+                <h3 class="lab-name">picoCTF</h3>
+                <p class="lab-handle accent-cyan">picoctf.org</p>
+              </div>
+            </div>
+            <div class="lab-stats">
+              <div class="lab-stat"><span class="lab-stat__val accent-green">20+</span><span class="lab-stat__lbl">Challenges</span></div>
+              <div class="lab-stat"><span class="lab-stat__val accent-cyan">Beginner</span><span class="lab-stat__lbl">Level</span></div>
+            </div>
+            <div class="lab-progress-wrap">
+              <div class="lab-progress-bar" data-pct="45" style="width:45%"></div>
+            </div>
+            <p class="lab-focus">Focus: Cryptography, Web, Binary exploitation, General Skills</p>
+            <a href="https://picoctf.org" target="_blank" rel="noopener" class="lab-link" aria-label="Visit picoCTF">Visit Platform ↗</a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ── 9. ACHIEVEMENTS ─────────────────────────────────────── -->
+    <section id="achievements" class="section section--alt" aria-label="Achievements">
+      <div class="container">
+        <header class="section__header reveal">
+          <p class="section__eyebrow">// 08 — MILESTONES</p>
+          <h2 class="section__title">Achieve<span class="accent-green">ments</span></h2>
+        </header>
+
+        <div class="achievements-grid">
+          <div class="achievement-card glass-card reveal">
+            <span class="ach-icon" aria-hidden="true">🥇</span>
+            <h3 class="ach-title">Cisco Cybersecurity Path</h3>
+            <p class="ach-desc">Completed three Cisco Networking Academy courses covering cybersecurity fundamentals, network defence, and Packet Tracer simulation.</p>
+            <span class="ach-year">2023 – 2024</span>
+          </div>
+          <div class="achievement-card glass-card reveal">
+            <span class="ach-icon" aria-hidden="true">🏗️</span>
+            <h3 class="ach-title">IDS System Build</h3>
+            <p class="ach-desc">Successfully designed and deployed a real-time Python-based Intrusion Detection System as an independent academic project.</p>
+            <span class="ach-year">2024</span>
+          </div>
+          <div class="achievement-card glass-card reveal">
+            <span class="ach-icon" aria-hidden="true">🎓</span>
+            <h3 class="ach-title">BIT Enrolment — Cyber Security</h3>
+            <p class="ach-desc">Enrolled in Victoria University's BIT programme with a specialisation in Cyber Security, progressing through advanced coursework.</p>
+            <span class="ach-year">Oct 2023</span>
+          </div>
+          <div class="achievement-card glass-card reveal">
+            <span class="ach-icon" aria-hidden="true">🔭</span>
+            <h3 class="ach-title">TryHackMe Hacker Rank</h3>
+            <p class="ach-desc">Achieved Hacker rank on TryHackMe by completing over 15 rooms across web exploitation, network security, and privilege escalation.</p>
+            <span class="ach-year">2024</span>
+          </div>
+          <div class="achievement-card glass-card reveal">
+            <span class="ach-icon" aria-hidden="true">🌐</span>
+            <h3 class="ach-title">NSBM Foundation — IT</h3>
+            <p class="ach-desc">Completed Foundation Programme in Information Technology at NSBM Green University, building a strong base for advanced cybersecurity studies.</p>
+            <span class="ach-year">Oct 2023</span>
+          </div>
+          <div class="achievement-card glass-card reveal">
+            <span class="ach-icon" aria-hidden="true">🔐</span>
+            <h3 class="ach-title">Web Security Labs</h3>
+            <p class="ach-desc">Completed 10+ PortSwigger Web Security Academy labs covering SQL injection, XSS, and authentication bypass vulnerabilities.</p>
+            <span class="ach-year">2024 – Present</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── 10. BLOG / RESEARCH ─────────────────────────────────── -->
+    <section id="blog" class="section" aria-label="Blog and research articles">
+      <div class="container">
+        <header class="section__header reveal">
+          <p class="section__eyebrow">// 09 — THOUGHTS &amp; RESEARCH</p>
+          <h2 class="section__title">Blog &amp; <span class="accent-green">Research</span></h2>
+        </header>
+
+        <div class="blog-grid">
+
+          <article class="blog-card glass-card reveal" aria-label="Blog post on alert fatigue">
+            <div class="blog-card__meta">
+              <span class="blog-tag">Research</span>
+              <span class="blog-date">Jun 2025</span>
+            </div>
+            <h3 class="blog-card__title">Alert Fatigue in Modern SOC Environments</h3>
+            <p class="blog-card__excerpt">Exploring how overwhelming false-positive rates in SIEM systems reduce analyst effectiveness — and strategies for intelligent alert filtering to improve response times.</p>
+            <a href="#" class="blog-card__link" aria-label="Read full article">Read Article →</a>
+          </article>
+
+          <article class="blog-card glass-card reveal" aria-label="Blog post on IDS">
+            <div class="blog-card__meta">
+              <span class="blog-tag">Technical</span>
+              <span class="blog-date">Mar 2025</span>
+            </div>
+            <h3 class="blog-card__title">Building a Python IDS from Scratch</h3>
+            <p class="blog-card__excerpt">A walkthrough of building a lightweight Intrusion Detection System using Python log monitoring, regex pattern matching, and real-time event correlation without expensive commercial tooling.</p>
+            <a href="#" class="blog-card__link" aria-label="Read full article">Read Article →</a>
+          </article>
+
+          <article class="blog-card glass-card reveal" aria-label="Blog post on network security">
+            <div class="blog-card__meta">
+              <span class="blog-tag">Educational</span>
+              <span class="blog-date">Jan 2025</span>
+            </div>
+            <h3 class="blog-card__title">Network Security Essentials for Beginners</h3>
+            <p class="blog-card__excerpt">A practical guide covering TCP/IP fundamentals, common attack vectors, Wireshark packet analysis, and basic defensive configurations — written for students entering the cybersecurity field.</p>
+            <a href="#" class="blog-card__link" aria-label="Read full article">Read Article →</a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ── 11. CONTACT ──────────────────────────────────────────── -->
+    <section id="contact" class="section section--alt" aria-label="Contact">
+      <div class="container">
+        <header class="section__header reveal">
+          <p class="section__eyebrow">// 10 — GET IN TOUCH</p>
+          <h2 class="section__title">Con<span class="accent-green">tact</span></h2>
+          <p class="section__sub">I'm actively looking for cybersecurity internship opportunities. Have a role or a project? Let's talk.</p>
+        </header>
+
+        <div class="contact__grid">
+
+          <!-- Contact info panel -->
+          <div class="contact__info reveal reveal--left">
+            <a href="mailto:lahirulakshan0817@gmail.com" class="contact-item glass-card" aria-label="Send email to Lahiru">
+              <span class="contact-icon" aria-hidden="true">📧</span>
+              <div>
+                <p class="contact-label">Email</p>
+                <p class="contact-val accent-cyan">lahirulakshan0817@gmail.com</p>
+              </div>
+            </a>
+            <a href="tel:+94776102579" class="contact-item glass-card" aria-label="Call Lahiru">
+              <span class="contact-icon" aria-hidden="true">📱</span>
+              <div>
+                <p class="contact-label">Phone</p>
+                <p class="contact-val accent-cyan">+94 77 610 2579</p>
+              </div>
+            </a>
+            <a href="https://www.linkedin.com/in/lahiru-lakshan0817" target="_blank" rel="noopener" class="contact-item glass-card" aria-label="View LinkedIn profile">
+              <span class="contact-icon" aria-hidden="true">💼</span>
+              <div>
+                <p class="contact-label">LinkedIn</p>
+                <p class="contact-val accent-cyan">lahiru-lakshan0817</p>
+              </div>
+            </a>
+            <a href="https://github.com/lahiru-lakshan0817" target="_blank" rel="noopener" class="contact-item glass-card" aria-label="View GitHub profile">
+              <span class="contact-icon" aria-hidden="true">🐙</span>
+              <div>
+                <p class="contact-label">GitHub</p>
+                <p class="contact-val accent-cyan">lahiru-lakshan0817</p>
+              </div>
+            </a>
+            <div class="contact-item glass-card" aria-label="Location">
+              <span class="contact-icon" aria-hidden="true">📍</span>
+              <div>
+                <p class="contact-label">Location</p>
+                <p class="contact-val">Horana, Sri Lanka &amp; Remote</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact form -->
+          <div class="contact__form reveal reveal--right">
+            <div class="glass-card form-card">
+              <h3 class="form-title">Send a Message</h3>
+              <form id="contact-form" novalidate aria-label="Contact form">
+                <div class="form-group">
+                  <label for="cf-name" class="form-label">Name <span aria-hidden="true">*</span></label>
+                  <input type="text" id="cf-name" name="name" class="form-input" placeholder="Your name" required autocomplete="name" aria-required="true" />
+                </div>
+                <div class="form-group">
+                  <label for="cf-email" class="form-label">Email <span aria-hidden="true">*</span></label>
+                  <input type="email" id="cf-email" name="email" class="form-input" placeholder="your@email.com" required autocomplete="email" aria-required="true" />
+                </div>
+                <div class="form-group">
+                  <label for="cf-subject" class="form-label">Subject</label>
+                  <input type="text" id="cf-subject" name="subject" class="form-input" placeholder="Internship Opportunity / Project" autocomplete="off" />
+                </div>
+                <div class="form-group">
+                  <label for="cf-message" class="form-label">Message <span aria-hidden="true">*</span></label>
+                  <textarea id="cf-message" name="message" class="form-input form-textarea" rows="5" placeholder="Tell me about the opportunity..." required aria-required="true"></textarea>
+                </div>
+                <button type="submit" class="btn btn--primary btn--full" id="form-submit">
+                  <span id="form-submit-text">Send Message 🚀</span>
+                </button>
+                <div id="form-feedback" class="form-feedback" role="alert" aria-live="polite"></div>
+              </form>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__brand">
+          <a href="#hero" class="nav-brand" aria-label="Back to top">
+            <span class="brand-tag">&lt;</span><span class="brand-name">LL</span><span class="brand-tag"> /&gt;</span>
+          </a>
+          <p class="footer__tagline">Securing the digital world,<br>one line of code at a time.</p>
+        </div>
+
+        <nav class="footer__nav" aria-label="Footer navigation">
+          <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#labs">Labs</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer__social">
+          <a href="mailto:lahirulakshan0817@gmail.com" class="social-link" aria-label="Email Lahiru">
+            <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/in/lahiru-lakshan0817" target="_blank" rel="noopener" class="social-link" aria-label="LinkedIn profile">
+            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+          <a href="https://github.com/lahiru-lakshan0817" target="_blank" rel="noopener" class="social-link" aria-label="GitHub profile">
+            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p class="footer__copy">
+          <span class="accent-green">©</span> 2025 Lahiru Lakshan. Built with 
+          <span class="accent-green">HTML5</span>, 
+          <span class="accent-cyan">CSS3</span> &amp; 
+          <span class="accent-green">Vanilla JS</span>.
+        </p>
+        <p class="footer__status">
+          <span class="badge-pulse" aria-hidden="true"></span>
+          <span>All systems operational</span>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Skip to main content (accessibility) -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <script src="src/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,140 @@
+/* ================================================================
+   animations.css — All @keyframes and animation utilities
+   Lahiru Lakshan | Cybersecurity Portfolio
+================================================================ */
+
+/* ── Typing cursor blink ───────────────────────────────────────── */
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0; }
+}
+
+/* ── Neon glow pulse (green accent) ───────────────────────────── */
+@keyframes glow-pulse-green {
+  0%, 100% { text-shadow: 0 0 8px rgba(0,255,136,.6), 0 0 20px rgba(0,255,136,.3); }
+  50%       { text-shadow: 0 0 16px rgba(0,255,136,.9), 0 0 40px rgba(0,255,136,.6), 0 0 60px rgba(0,255,136,.3); }
+}
+
+@keyframes glow-pulse-cyan {
+  0%, 100% { text-shadow: 0 0 8px rgba(0,217,255,.6), 0 0 20px rgba(0,217,255,.3); }
+  50%       { text-shadow: 0 0 16px rgba(0,217,255,.9), 0 0 40px rgba(0,217,255,.6); }
+}
+
+/* ── Glitch effect ─────────────────────────────────────────────── */
+@keyframes glitch-clip-1 {
+  0%  { clip-path: inset(20% 0 60% 0); transform: translate(-4px, 0); }
+  25% { clip-path: inset(60% 0 10% 0); transform: translate(4px, 0); }
+  50% { clip-path: inset(40% 0 40% 0); transform: translate(-2px, 0); }
+  75% { clip-path: inset(10% 0 80% 0); transform: translate(2px, 0); }
+  100%{ clip-path: inset(20% 0 60% 0); transform: translate(0, 0); }
+}
+@keyframes glitch-clip-2 {
+  0%  { clip-path: inset(65% 0 5%  0); transform: translate(4px, 0) skewX(-1deg); }
+  25% { clip-path: inset(5%  0 70% 0); transform: translate(-4px, 0) skewX(1deg); }
+  50% { clip-path: inset(35% 0 35% 0); transform: translate(2px, 0); }
+  75% { clip-path: inset(80% 0 5%  0); transform: translate(-2px, 0); }
+  100%{ clip-path: inset(65% 0 5%  0); transform: translate(0, 0); }
+}
+
+/* ── Profile ring spin ─────────────────────────────────────────── */
+@keyframes ring-spin-cw  { to { transform: rotate(360deg); } }
+@keyframes ring-spin-ccw { to { transform: rotate(-360deg); } }
+
+/* ── Badge pulse dot ───────────────────────────────────────────── */
+@keyframes badge-pulse {
+  0%, 100% { transform: scale(1);   opacity: 1; box-shadow: 0 0 0 0 rgba(0,255,136,.6); }
+  50%       { transform: scale(1.2); opacity: .8; box-shadow: 0 0 0 6px rgba(0,255,136,0); }
+}
+
+/* ── Scroll dot ─────────────────────────────────────────────────── */
+@keyframes scroll-drop {
+  0%   { opacity: 1; transform: translateY(0); }
+  80%  { opacity: .5; }
+  100% { opacity: 0; transform: translateY(14px); }
+}
+
+/* ── Reveal (scroll-triggered via .reveal.visible) ─────────────── */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(32px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeInLeft {
+  from { opacity: 0; transform: translateX(-40px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+@keyframes fadeInRight {
+  from { opacity: 0; transform: translateX(40px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+/* ── Skill bar fill ─────────────────────────────────────────────── */
+@keyframes fillBar {
+  from { width: 0; }
+  to   { /* width set by JS / inline style */ }
+}
+
+/* ── Boot overlay ───────────────────────────────────────────────── */
+@keyframes bootFadeOut {
+  to { opacity: 0; pointer-events: none; visibility: hidden; }
+}
+
+/* ── Floating particle ──────────────────────────────────────────── */
+@keyframes float-particle {
+  0%   { transform: translateY(0) translateX(0); opacity: 0; }
+  10%  { opacity: 1; }
+  90%  { opacity: 1; }
+  100% { transform: translateY(-100vh) translateX(40px); opacity: 0; }
+}
+
+/* ── Card hover lift ────────────────────────────────────────────── */
+@keyframes card-lift {
+  to { transform: translateY(-6px); }
+}
+
+/* ── Security badge bounce ──────────────────────────────────────── */
+@keyframes bounce-in {
+  0%   { transform: scale(0) translateX(-50%); opacity: 0; }
+  60%  { transform: scale(1.1) translateX(-50%); opacity: 1; }
+  80%  { transform: scale(.95) translateX(-50%); }
+  100% { transform: scale(1) translateX(-50%); opacity: 1; }
+}
+
+/* ── Navbar slide-down ──────────────────────────────────────────── */
+@keyframes navSlideDown {
+  from { transform: translateY(-100%); opacity: 0; }
+  to   { transform: translateY(0); opacity: 1; }
+}
+
+/* ── Counter count-up (JS handles value; CSS just adds visual pop) */
+@keyframes pop-count {
+  0%   { transform: scale(1); }
+  40%  { transform: scale(1.25); color: #00ff88; }
+  100% { transform: scale(1); }
+}
+
+/* ── Lab progress bar fill ──────────────────────────────────────── */
+@keyframes fillLabBar {
+  from { width: 0 !important; opacity: 0; }
+  to   { opacity: 1; }
+}
+
+/* ── Border rotate (profile frame inner glow) ───────────────────── */
+@keyframes border-glow-rotate {
+  0%   { filter: hue-rotate(0deg); }
+  100% { filter: hue-rotate(360deg); }
+}
+
+/* ── Matrix column drop ─────────────────────────────────────────── */
+/* (Handled entirely via canvas in main.js) */
+
+/* ── Reduced motion overrides ───────────────────────────────────── */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration:       .01ms !important;
+    animation-iteration-count: 1    !important;
+    transition-duration:       .01ms !important;
+    scroll-behavior:           auto  !important;
+  }
+}
