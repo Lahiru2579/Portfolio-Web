@@ -96,8 +96,8 @@ function initTypingEffect() {
   if (!el) return;
 
   const titles = [
-    'Cybersecurity Undergraduate',
-    'SOC Analyst Aspirant',
+    'Major In Cybersecurity',
+    'Cybersecurity Analyst Aspirant',
     'Ethical Hacking Enthusiast',
     'Network Security Researcher',
     'Vulnerability Assessment Learner',
@@ -463,3 +463,6 @@ document.addEventListener('DOMContentLoaded', () => {
 document.addEventListener('visibilitychange', () => {
   if (!document.hidden) initSkillBars();
 });
+
+
+

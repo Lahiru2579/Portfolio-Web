@@ -474,7 +474,7 @@ button { border: none; background: none; font: inherit; cursor: pointer; }
 }
 .stat { text-align: center; }
 .stat__val {
-  display: block;
+  display: inline-block;
   font-family: var(--ff-display);
   font-size: 1.8rem;
   font-weight: 800;
@@ -486,7 +486,7 @@ button { border: none; background: none; font: inherit; cursor: pointer; }
 .stat:nth-child(7) .stat__val { color: var(--cyan); text-shadow: var(--glow-c); }
 .stat__suffix { color: var(--green); font-family: var(--ff-display); font-size: 1.2rem; }
 .stat__label {
-  display: block;
+  display: flex;
   font-family: var(--ff-mono);
   font-size: .65rem;
   color: var(--grey-dim);
@@ -1199,3 +1199,7 @@ button { border: none; background: none; font: inherit; cursor: pointer; }
   .tc-header  { flex-direction: column; gap: .4rem; }
   .contact__info .contact-item { flex-direction: column; align-items: flex-start; }
 }
+
+
+
+
